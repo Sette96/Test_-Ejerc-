@@ -1,0 +1,25 @@
+#include <iostream>
+#include <string>
+using namespace std;
+// Consignas
+//
+
+ 
+int main(){
+   int miVector[5]; 
+
+   //guardo en la ultima posicion el valor 45
+   miVector[4] = 45;
+   
+   // guardo en la primer poscionin el valor 10
+   miVector [0] = 10;
+
+   //mostrar por pantalla los valores
+   cout << miVector [4] << "-" << miVector[0];
+ 
+ 
+ 
+  return 0;
+}
+
+
